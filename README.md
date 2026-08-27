@@ -18,7 +18,7 @@ policy and nothing else — the app's source is not here.
 
 ## Publishing
 
-Settings → Pages → Source: **Deploy from a branch** → `master` / root → Save.
+Settings → Pages → Source: **Deploy from a branch** → `main` / `/ (root)` → Save.
 The URL above goes live about a minute later, and that is the URL to paste
 into Play Console under *Policy → App content → Privacy policy*.
 
