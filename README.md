@@ -1,6 +1,6 @@
-# Discipline Coach — Privacy Policy
+# AI Discipline Coach — Privacy Policy
 
-The published privacy policy for **Discipline Coach** for Android
+The published privacy policy for **AI Discipline Coach** for Android
 (`com.prajjwalgautam.disciplinecoach`).
 
 **Live page:** https://prajjwalgautam.github.io/discipline-coach-privacy/
